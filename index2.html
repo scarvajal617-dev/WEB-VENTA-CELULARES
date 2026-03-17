@@ -1,0 +1,4585 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <!-- ============================================
+         META ETIQUETAS & SEO
+    ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda online de celulares en Colombia. Samsung, Xiaomi, iPhone, Motorola. Envíos gratis, garantía y pagos seguros.">
+    <meta name="keywords" content="celulares, smartphones, Colombia, Samsung, Xiaomi, iPhone, tienda online">
+    <meta name="author" content="TecnoMóvil Colombia">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tecnomovilcolombia.com/">
+    <meta property="og:title" content="TecnoMóvil Colombia - Los Mejores Celulares">
+    <meta property="og:description" content="Encuentra smartphones de gama alta, media y económica con promociones exclusivas.">
+    <meta property="og:image" content="https://tecnomovilcolombia.com/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="TecnoMóvil Colombia">
+    <meta property="twitter:description" content="Los mejores celulares al mejor precio en Colombia">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://tecnomovilcolombia.com/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+    
+    <!-- PWA Manifest (Embedded) -->
+    <link rel="manifest" href="data:application/manifest+json,{
+        &quot;name&quot;: &quot;TecnoMóvil Colombia&quot;,
+        &quot;short_name&quot;: &quot;TecnoMóvil&quot;,
+        &quot;start_url&quot;: &quot;/&quot;,
+        &quot;display&quot;: &quot;standalone&quot;,
+        &quot;background_color&quot;: &quot;#ffffff&quot;,
+        &quot;theme_color&quot;: &quot;#2563eb&quot;,
+        &quot;icons&quot;: [{
+            &quot;src&quot;: &quot;icon-192.png&quot;,
+            &quot;sizes&quot;: &quot;192x192&quot;,
+            &quot;type&quot;: &quot;image/png&quot;
+        }]
+    }">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    
+    <!-- External Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ElectronicsStore",
+        "name": "TecnoMóvil Colombia",
+        "image": "https://tecnomovilcolombia.com/logo.png",
+        "description": "Tienda online de celulares en Colombia",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "CO",
+            "addressRegion": "Bogotá"
+        },
+        "priceRange": "$$$",
+        "telephone": "+57-300-123-4567",
+        "openingHours": "Mo-Sa 08:00-20:00"
+    }
+    </script>
+    
+    <title>TecnoMóvil Colombia | Los Mejores Celulares al Mejor Precio</title>
+    
+    <style>
+        /* ============================================
+           CSS CUSTOM PROPERTIES (VARIABLES)
+        ============================================ */
+        :root {
+            /* Color Palette */
+            --primary-50: #eff6ff;
+            --primary-100: #dbeafe;
+            --primary-200: #bfdbfe;
+            --primary-300: #93c5fd;
+            --primary-400: #60a5fa;
+            --primary-500: #3b82f6;
+            --primary-600: #2563eb;
+            --primary-700: #1d4ed8;
+            --primary-800: #1e40af;
+            --primary-900: #1e3a8a;
+            
+            --secondary-50: #f8fafc;
+            --secondary-100: #f1f5f9;
+            --secondary-200: #e2e8f0;
+            --secondary-300: #cbd5e1;
+            --secondary-400: #94a3b8;
+            --secondary-500: #64748b;
+            --secondary-600: #475569;
+            --secondary-700: #334155;
+            --secondary-800: #1e293b;
+            --secondary-900: #0f172a;
+            
+            --accent-500: #f59e0b;
+            --accent-600: #d97706;
+            --accent-700: #b45309;
+            
+            --success-500: #10b981;
+            --success-600: #059669;
+            
+            --danger-500: #ef4444;
+            --danger-600: #dc2626;
+            
+            --warning-500: #f59e0b;
+            
+            /* Spacing */
+            --space-1: 0.25rem;
+            --space-2: 0.5rem;
+            --space-3: 0.75rem;
+            --space-4: 1rem;
+            --space-5: 1.25rem;
+            --space-6: 1.5rem;
+            --space-8: 2rem;
+            --space-10: 2.5rem;
+            --space-12: 3rem;
+            --space-16: 4rem;
+            --space-20: 5rem;
+            --space-24: 6rem;
+            
+            /* Typography */
+            --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-size-xs: 0.75rem;
+            --font-size-sm: 0.875rem;
+            --font-size-base: 1rem;
+            --font-size-lg: 1.125rem;
+            --font-size-xl: 1.25rem;
+            --font-size-2xl: 1.5rem;
+            --font-size-3xl: 1.875rem;
+            --font-size-4xl: 2.25rem;
+            --font-size-5xl: 3rem;
+            --font-size-6xl: 3.75rem;
+            
+            /* Font Weights */
+            --font-weight-light: 300;
+            --font-weight-normal: 400;
+            --font-weight-medium: 500;
+            --font-weight-semibold: 600;
+            --font-weight-bold: 700;
+            --font-weight-extrabold: 800;
+            --font-weight-black: 900;
+            
+            /* Line Heights */
+            --leading-tight: 1.25;
+            --leading-normal: 1.5;
+            --leading-relaxed: 1.625;
+            
+            /* Letter Spacing */
+            --tracking-tight: -0.025em;
+            --tracking-normal: 0;
+            --tracking-wide: 0.025em;
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+            
+            /* Border Radius */
+            --radius-sm: 0.25rem;
+            --radius: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --radius-2xl: 1.5rem;
+            --radius-3xl: 2rem;
+            --radius-full: 9999px;
+            
+            /* Transitions */
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            
+            /* Z-Index Scale */
+            --z-dropdown: 1000;
+            --z-sticky: 1020;
+            --z-fixed: 1030;
+            --z-modal-backdrop: 1040;
+            --z-modal: 1050;
+            --z-popover: 1060;
+            --z-tooltip: 1070;
+            
+            /* Container */
+            --container-sm: 640px;
+            --container-md: 768px;
+            --container-lg: 1024px;
+            --container-xl: 1280px;
+            --container-2xl: 1536px;
+        }
+        
+        /* ============================================
+           CSS RESET & BASE STYLES
+        ============================================ */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+        
+        body {
+            font-family: var(--font-family);
+            font-size: var(--font-size-base);
+            font-weight: var(--font-weight-normal);
+            line-height: var(--leading-normal);
+            color: var(--secondary-800);
+            background-color: var(--secondary-50);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* ============================================
+           ACCESSIBILITY
+        ============================================ */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        :focus-visible {
+            outline: 2px solid var(--primary-500);
+            outline-offset: 2px;
+        }
+        
+        /* Skip Link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-600);
+            color: white;
+            padding: var(--space-2) var(--space-4);
+            z-index: var(--z-tooltip);
+            transition: top var(--transition-fast);
+        }
+        
+        .skip-link:focus {
+            top: 0;
+        }
+        
+        /* ============================================
+           TYPOGRAPHY
+        ============================================ */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: var(--font-weight-bold);
+            line-height: var(--leading-tight);
+            color: var(--secondary-900);
+        }
+        
+        h1 { font-size: var(--font-size-5xl); }
+        h2 { font-size: var(--font-size-4xl); }
+        h3 { font-size: var(--font-size-3xl); }
+        h4 { font-size: var(--font-size-2xl); }
+        h5 { font-size: var(--font-size-xl); }
+        h6 { font-size: var(--font-size-lg); }
+        
+        p {
+            margin-bottom: var(--space-4);
+        }
+        
+        a {
+            color: var(--primary-600);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+        
+        a:hover {
+            color: var(--primary-700);
+        }
+        
+        /* ============================================
+           UTILITY CLASSES
+        ============================================ */
+        .container {
+            width: 100%;
+            max-width: var(--container-xl);
+            margin: 0 auto;
+            padding: 0 var(--space-4);
+        }
+        
+        .container-sm { max-width: var(--container-sm); }
+        .container-md { max-width: var(--container-md); }
+        .container-lg { max-width: var(--container-lg); }
+        .container-2xl { max-width: var(--container-2xl); }
+        
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+        .text-right { text-align: right; }
+        
+        .flex { display: flex; }
+        .flex-col { flex-direction: column; }
+        .items-center { align-items: center; }
+        .justify-center { justify-content: center; }
+        .justify-between { justify-content: space-between; }
+        .gap-2 { gap: var(--space-2); }
+        .gap-4 { gap: var(--space-4); }
+        .gap-6 { gap: var(--space-6); }
+        .gap-8 { gap: var(--space-8); }
+        
+        .grid { display: grid; }
+        .grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+        .grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+        .grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+        .grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+        
+        .hidden { display: none; }
+        .block { display: block; }
+        .inline-block { display: inline-block; }
+        
+        .w-full { width: 100%; }
+        .h-full { height: 100%; }
+        
+        .py-4 { padding-top: var(--space-4); padding-bottom: var(--space-4); }
+        .py-8 { padding-top: var(--space-8); padding-bottom: var(--space-8); }
+        .py-12 { padding-top: var(--space-12); padding-bottom: var(--space-12); }
+        .py-16 { padding-top: var(--space-16); padding-bottom: var(--space-16); }
+        .py-20 { padding-top: var(--space-20); padding-bottom: var(--space-20); }
+        
+        .px-4 { padding-left: var(--space-4); padding-right: var(--space-4); }
+        .px-6 { padding-left: var(--space-6); padding-right: var(--space-6); }
+        .px-8 { padding-left: var(--space-8); padding-right: var(--space-8); }
+        
+        .mt-4 { margin-top: var(--space-4); }
+        .mt-8 { margin-top: var(--space-8); }
+        .mb-4 { margin-bottom: var(--space-4); }
+        .mb-8 { margin-bottom: var(--space-8); }
+        
+        .rounded { border-radius: var(--radius); }
+        .rounded-md { border-radius: var(--radius-md); }
+        .rounded-lg { border-radius: var(--radius-lg); }
+        .rounded-xl { border-radius: var(--radius-xl); }
+        .rounded-2xl { border-radius: var(--radius-2xl); }
+        .rounded-full { border-radius: var(--radius-full); }
+        
+        .shadow { box-shadow: var(--shadow); }
+        .shadow-md { box-shadow: var(--shadow-md); }
+        .shadow-lg { box-shadow: var(--shadow-lg); }
+        .shadow-xl { box-shadow: var(--shadow-xl); }
+        
+        .bg-white { background-color: white; }
+        .bg-primary { background-color: var(--primary-600); }
+        .bg-secondary { background-color: var(--secondary-100); }
+        .bg-accent { background-color: var(--accent-500); }
+        
+        .text-white { color: white; }
+        .text-primary { color: var(--primary-600); }
+        .text-secondary { color: var(--secondary-600); }
+        .text-accent { color: var(--accent-500); }
+        
+        .font-bold { font-weight: var(--font-weight-bold); }
+        .font-semibold { font-weight: var(--font-weight-semibold); }
+        .font-medium { font-weight: var(--font-weight-medium); }
+        
+        .text-sm { font-size: var(--font-size-sm); }
+        .text-base { font-size: var(--font-size-base); }
+        .text-lg { font-size: var(--font-size-lg); }
+        .text-xl { font-size: var(--font-size-xl); }
+        .text-2xl { font-size: var(--font-size-2xl); }
+        .text-3xl { font-size: var(--font-size-3xl); }
+        .text-4xl { font-size: var(--font-size-4xl); }
+        .text-5xl { font-size: var(--font-size-5xl); }
+        
+        /* ============================================
+           BUTTONS
+        ============================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            padding: var(--space-3) var(--space-6);
+            font-size: var(--font-size-base);
+            font-weight: var(--font-weight-semibold);
+            line-height: 1;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: middle;
+            border: 2px solid transparent;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            transition: all var(--transition);
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+        }
+        
+        .btn:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.5);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-700) 100%);
+            color: white;
+            border-color: var(--primary-600);
+        }
+        
+        .btn-primary:hover:not(:disabled) {
+            background: linear-gradient(135deg, var(--primary-700) 0%, var(--primary-800) 100%);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-primary:active:not(:disabled) {
+            transform: translateY(0);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--primary-600);
+            border-color: var(--primary-600);
+        }
+        
+        .btn-secondary:hover:not(:disabled) {
+            background: var(--primary-50);
+            transform: translateY(-2px);
+        }
+        
+        .btn-accent {
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            color: white;
+            border-color: var(--accent-500);
+        }
+        
+        .btn-accent:hover:not(:disabled) {
+            background: linear-gradient(135deg, var(--accent-600) 0%, var(--accent-700) 100%);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, var(--success-500) 0%, var(--success-600) 100%);
+            color: white;
+            border-color: var(--success-500);
+        }
+        
+        .btn-success:hover:not(:disabled) {
+            background: linear-gradient(135deg, var(--success-600) 0%, var(--success-700) 100%);
+            transform: translateY(-2px);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--secondary-700);
+            border-color: var(--secondary-300);
+        }
+        
+        .btn-outline:hover:not(:disabled) {
+            background: var(--secondary-100);
+        }
+        
+        .btn-sm {
+            padding: var(--space-2) var(--space-4);
+            font-size: var(--font-size-sm);
+        }
+        
+        .btn-lg {
+            padding: var(--space-4) var(--space-8);
+            font-size: var(--font-size-lg);
+        }
+        
+        .btn-block {
+            width: 100%;
+        }
+        
+        .btn-icon {
+            padding: var(--space-3);
+        }
+        
+        /* ============================================
+           HEADER
+        ============================================ */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: var(--z-fixed);
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition);
+        }
+        
+        .header.scrolled {
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .header-top {
+            background: linear-gradient(135deg, var(--secondary-800) 0%, var(--secondary-900) 100%);
+            color: white;
+            padding: var(--space-2) 0;
+            font-size: var(--font-size-sm);
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+        }
+        
+        .header-top-info {
+            display: flex;
+            gap: var(--space-6);
+            align-items: center;
+        }
+        
+        .header-top-info span {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-4) var(--space-6);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-black);
+            color: var(--primary-600);
+            text-decoration: none;
+            transition: transform var(--transition-fast);
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-icon {
+            font-size: var(--font-size-3xl);
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: var(--space-8);
+            align-items: center;
+            list-style: none;
+        }
+        
+        .nav-menu a {
+            font-weight: var(--font-weight-medium);
+            color: var(--secondary-700);
+            position: relative;
+            padding: var(--space-2) 0;
+            transition: color var(--transition-fast);
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-500), var(--primary-700));
+            transition: width var(--transition);
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary-600);
+        }
+        
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-menu a.active {
+            color: var(--primary-600);
+        }
+        
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--space-4);
+        }
+        
+        .cart-trigger {
+            position: relative;
+            background: none;
+            border: none;
+            font-size: var(--font-size-2xl);
+            color: var(--secondary-700);
+            cursor: pointer;
+            padding: var(--space-2);
+            border-radius: var(--radius-full);
+            transition: all var(--transition-fast);
+        }
+        
+        .cart-trigger:hover {
+            color: var(--primary-600);
+            background: var(--primary-50);
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            color: white;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-bold);
+            min-width: 20px;
+            height: 20px;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 5px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7);
+            }
+            50% {
+                transform: scale(1.1);
+                box-shadow: 0 0 0 10px rgba(245, 158, 11, 0);
+            }
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: var(--font-size-2xl);
+            color: var(--secondary-700);
+            cursor: pointer;
+            padding: var(--space-2);
+        }
+        
+        /* ============================================
+           HERO SECTION
+        ============================================ */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, var(--secondary-900) 0%, var(--primary-700) 50%, var(--primary-600) 100%);
+            padding: var(--space-24) 0 var(--space-16);
+            overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: heroBackground 15s ease-in-out infinite;
+        }
+        
+        @keyframes heroBackground {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .hero-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .hero-particle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: var(--radius-full);
+            animation: float 20s infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-16);
+            align-items: center;
+        }
+        
+        .hero-text {
+            color: white;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: var(--space-2) var(--space-4);
+            border-radius: var(--radius-full);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--space-6);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .hero-title {
+            font-size: clamp(var(--font-size-4xl), 5vw, var(--font-size-6xl));
+            font-weight: var(--font-weight-black);
+            line-height: var(--leading-tight);
+            margin-bottom: var(--space-6);
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+        
+        .hero-title span {
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-description {
+            font-size: var(--font-size-lg);
+            opacity: 0.9;
+            margin-bottom: var(--space-8);
+            max-width: 600px;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: var(--space-4);
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: var(--space-8);
+            margin-top: var(--space-12);
+            animation: fadeInUp 0.8s ease-out 0.8s both;
+        }
+        
+        .hero-stat {
+            text-align: center;
+        }
+        
+        .hero-stat-number {
+            font-size: var(--font-size-3xl);
+            font-weight: var(--font-weight-black);
+            color: var(--accent-500);
+        }
+        
+        .hero-stat-label {
+            font-size: var(--font-size-sm);
+            opacity: 0.8;
+        }
+        
+        .hero-image {
+            position: relative;
+            animation: fadeInRight 1s ease-out 0.5s both;
+        }
+        
+        .hero-image-container {
+            position: relative;
+            border-radius: var(--radius-3xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-2xl);
+            transform: perspective(1000px) rotateY(-5deg);
+            transition: transform var(--transition-slow);
+        }
+        
+        .hero-image-container:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            animation: heroImageFloat 6s ease-in-out infinite;
+        }
+        
+        @keyframes heroImageFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        .hero-image-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: 80%;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.3) 0%, transparent 70%);
+            filter: blur(40px);
+            animation: glow 3s ease-in-out infinite;
+        }
+        
+        @keyframes glow {
+            0%, 100% {
+                opacity: 0.5;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1.2);
+            }
+        }
+        
+        /* ============================================
+           ANIMATIONS
+        ============================================ */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-100%);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes shake {
+            0%, 100% {
+                transform: translateX(0);
+            }
+            25% {
+                transform: translateX(-5px);
+            }
+            75% {
+                transform: translateX(5px);
+            }
+        }
+        
+        /* Scroll Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* ============================================
+           FILTERS SECTION
+        ============================================ */
+        .filters {
+            background: white;
+            padding: var(--space-8) 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 100px;
+            z-index: var(--z-sticky);
+        }
+        
+        .filter-container {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-3);
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: var(--space-3) var(--space-6);
+            border: 2px solid var(--primary-200);
+            border-radius: var(--radius-full);
+            background: white;
+            color: var(--secondary-600);
+            font-weight: var(--font-weight-semibold);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .filter-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            opacity: 0;
+            transition: opacity var(--transition-fast);
+            z-index: -1;
+        }
+        
+        .filter-btn:hover {
+            border-color: var(--primary-500);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .filter-btn:hover::before {
+            opacity: 1;
+        }
+        
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            border-color: var(--primary-500);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+        
+        /* ============================================
+           PRODUCTS SECTION
+        ============================================ */
+        .products {
+            background: var(--secondary-50);
+            padding: var(--space-20) 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-16);
+        }
+        
+        .section-title {
+            font-size: clamp(var(--font-size-3xl), 4vw, var(--font-size-5xl));
+            font-weight: var(--font-weight-black);
+            margin-bottom: var(--space-4);
+            background: linear-gradient(135deg, var(--secondary-900) 0%, var(--primary-700) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .section-subtitle {
+            font-size: var(--font-size-lg);
+            color: var(--secondary-600);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-8);
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: var(--radius-2xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .product-card.loaded {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-2xl);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: var(--space-4);
+            left: var(--space-4);
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            color: white;
+            padding: var(--space-2) var(--space-4);
+            border-radius: var(--radius-full);
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-bold);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            z-index: 1;
+        }
+        
+        .product-badge.new {
+            background: linear-gradient(135deg, var(--success-500) 0%, var(--success-600) 100%);
+        }
+        
+        .product-badge.hot {
+            background: linear-gradient(135deg, var(--danger-500) 0%, var(--danger-600) 100%);
+            animation: pulse 2s infinite;
+        }
+        
+        .product-image {
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--secondary-100) 0%, var(--secondary-200) 100%);
+            padding: var(--space-6);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity var(--transition);
+        }
+        
+        .product-card:hover .product-image::before {
+            opacity: 1;
+        }
+        
+        .product-image img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: transform var(--transition-slow);
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .product-quick-actions {
+            position: absolute;
+            top: var(--space-4);
+            right: var(--space-4);
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-2);
+            opacity: 0;
+            transform: translateX(20px);
+            transition: all var(--transition-fast);
+        }
+        
+        .product-card:hover .product-quick-actions {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .quick-action-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-full);
+            background: white;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-lg);
+            color: var(--secondary-600);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-fast);
+        }
+        
+        .quick-action-btn:hover {
+            background: var(--primary-600);
+            color: white;
+            transform: scale(1.1);
+        }
+        
+        .product-info {
+            padding: var(--space-6);
+        }
+        
+        .product-brand {
+            font-size: var(--font-size-sm);
+            color: var(--secondary-500);
+            font-weight: var(--font-weight-semibold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-2);
+        }
+        
+        .product-name {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-bold);
+            color: var(--secondary-800);
+            margin-bottom: var(--space-4);
+            line-height: var(--leading-tight);
+        }
+        
+        .product-specs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-3);
+            margin-bottom: var(--space-4);
+            padding: var(--space-4);
+            background: var(--secondary-50);
+            border-radius: var(--radius-lg);
+        }
+        
+        .product-spec {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+            font-size: var(--font-size-sm);
+            color: var(--secondary-600);
+        }
+        
+        .product-spec i {
+            color: var(--primary-500);
+            font-size: var(--font-size-base);
+        }
+        
+        .product-price {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            margin-bottom: var(--space-4);
+        }
+        
+        .price-old {
+            text-decoration: line-through;
+            color: var(--secondary-400);
+            font-size: var(--font-size-base);
+        }
+        
+        .price-new {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-black);
+            color: var(--primary-600);
+        }
+        
+        .price-discount {
+            background: linear-gradient(135deg, var(--danger-500) 0%, var(--danger-600) 100%);
+            color: white;
+            padding: var(--space-1) var(--space-3);
+            border-radius: var(--radius-full);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-bold);
+        }
+        
+        .product-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-3);
+        }
+        
+        .btn-add-cart {
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            color: white;
+            border: none;
+            padding: var(--space-3);
+            border-radius: var(--radius-lg);
+            font-weight: var(--font-weight-semibold);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+        }
+        
+        .btn-add-cart:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-add-cart:active {
+            transform: translateY(0);
+        }
+        
+        .btn-view {
+            background: white;
+            color: var(--primary-600);
+            border: 2px solid var(--primary-600);
+            padding: var(--space-3);
+            border-radius: var(--radius-lg);
+            font-weight: var(--font-weight-semibold);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+        }
+        
+        .btn-view:hover {
+            background: var(--primary-600);
+            color: white;
+        }
+        
+        /* ============================================
+           PROMOTIONS SECTION
+        ============================================ */
+        .promotions {
+            background: linear-gradient(135deg, var(--secondary-900) 0%, var(--secondary-800) 100%);
+            color: white;
+            padding: var(--space-20) 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .promotions::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(37, 99, 235, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.3) 0%, transparent 50%);
+            animation: promoBackground 20s ease-in-out infinite;
+        }
+        
+        @keyframes promoBackground {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+        
+        .promotions .section-title {
+            background: linear-gradient(135deg, white 0%, var(--accent-500) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .promotions .section-subtitle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-6);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .promo-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-8);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all var(--transition);
+        }
+        
+        .promo-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+        
+        .promo-icon {
+            font-size: var(--font-size-5xl);
+            margin-bottom: var(--space-6);
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: bounce 2s infinite;
+        }
+        
+        .promo-card h3 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--space-3);
+            color: white;
+        }
+        
+        .promo-card p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: var(--font-size-base);
+            margin-bottom: 0;
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-6);
+            margin-top: var(--space-12);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: var(--space-6) var(--space-8);
+            border-radius: var(--radius-2xl);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            min-width: 100px;
+            transition: all var(--transition-fast);
+        }
+        
+        .countdown-item:hover {
+            transform: scale(1.1);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .countdown-number {
+            font-size: var(--font-size-4xl);
+            font-weight: var(--font-weight-black);
+            background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+        
+        .countdown-label {
+            font-size: var(--font-size-sm);
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: var(--space-2);
+        }
+        
+        /* ============================================
+           BENEFITS SECTION
+        ============================================ */
+        .benefits {
+            background: white;
+            padding: var(--space-20) 0;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-8);
+        }
+        
+        .benefit-card {
+            text-align: center;
+            padding: var(--space-8);
+            border-radius: var(--radius-2xl);
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, var(--primary-50) 0%, var(--primary-100) 100%);
+            opacity: 0;
+            transition: opacity var(--transition);
+            z-index: -1;
+        }
+        
+        .benefit-card:hover::before {
+            opacity: 1;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .benefit-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            border-radius: var(--radius-2xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-6);
+            font-size: var(--font-size-3xl);
+            color: white;
+            box-shadow: var(--shadow-lg);
+            transition: all var(--transition-bounce);
+        }
+        
+        .benefit-card:hover .benefit-icon {
+            transform: rotateY(360deg);
+        }
+        
+        .benefit-card h3 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--space-3);
+            color: var(--secondary-800);
+        }
+        
+        .benefit-card p {
+            color: var(--secondary-600);
+            font-size: var(--font-size-base);
+            margin-bottom: 0;
+        }
+        
+        /* ============================================
+           TESTIMONIALS SECTION
+        ============================================ */
+        .testimonials {
+            background: var(--secondary-50);
+            padding: var(--space-20) 0;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: var(--space-8);
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: var(--space-8);
+            border-radius: var(--radius-2xl);
+            box-shadow: var(--shadow-md);
+            position: relative;
+            transition: all var(--transition);
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: var(--space-4);
+            left: var(--space-6);
+            font-size: var(--font-size-6xl);
+            color: var(--primary-200);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            color: var(--secondary-600);
+            margin-bottom: var(--space-6);
+            position: relative;
+            z-index: 1;
+            line-height: var(--leading-relaxed);
+        }
+        
+        .testimonial-rating {
+            display: flex;
+            gap: var(--space-1);
+            margin-bottom: var(--space-4);
+            color: var(--accent-500);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: var(--space-4);
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: var(--font-weight-bold);
+            font-size: var(--font-size-xl);
+        }
+        
+        .author-info h4 {
+            font-size: var(--font-size-base);
+            color: var(--secondary-800);
+            margin-bottom: var(--space-1);
+        }
+        
+        .author-info p {
+            font-size: var(--font-size-sm);
+            color: var(--secondary-500);
+            margin-bottom: 0;
+        }
+        
+        /* ============================================
+           FAQ SECTION
+        ============================================ */
+        .faq {
+            background: white;
+            padding: var(--space-20) 0;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            border: 1px solid var(--secondary-200);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--space-4);
+            overflow: hidden;
+            transition: all var(--transition-fast);
+        }
+        
+        .faq-item:hover {
+            border-color: var(--primary-300);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .faq-item.active {
+            border-color: var(--primary-500);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .faq-question {
+            padding: var(--space-6);
+            background: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: var(--font-weight-semibold);
+            color: var(--secondary-800);
+            transition: all var(--transition-fast);
+        }
+        
+        .faq-question:hover {
+            background: var(--primary-50);
+        }
+        
+        .faq-question i {
+            transition: transform var(--transition);
+            color: var(--primary-500);
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-slow);
+            background: var(--secondary-50);
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        
+        .faq-answer-content {
+            padding: var(--space-6);
+            color: var(--secondary-600);
+            line-height: var(--leading-relaxed);
+        }
+        
+        /* ============================================
+           CONTACT SECTION
+        ============================================ */
+        .contact {
+            background: linear-gradient(135deg, var(--secondary-900) 0%, var(--primary-700) 100%);
+            color: white;
+            padding: var(--space-20) 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+        }
+        
+        .contact .section-title,
+        .contact .section-subtitle {
+            color: white;
+        }
+        
+        .contact .section-subtitle {
+            opacity: 0.9;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-16);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info h3 {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-6);
+            color: white;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-4);
+            margin-bottom: var(--space-6);
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-xl);
+            transition: all var(--transition-fast);
+        }
+        
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(10px);
+        }
+        
+        .contact-item i {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-xl);
+            flex-shrink: 0;
+        }
+        
+        .contact-item div h4 {
+            font-size: var(--font-size-base);
+            margin-bottom: var(--space-1);
+            color: white;
+        }
+        
+        .contact-item div p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: var(--font-size-sm);
+            margin-bottom: 0;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--space-3);
+            margin-top: var(--space-8);
+        }
+        
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-xl);
+            color: white;
+            transition: all var(--transition-fast);
+        }
+        
+        .social-link:hover {
+            background: white;
+            color: var(--primary-600);
+            transform: translateY(-5px) rotate(360deg);
+        }
+        
+        .contact-form {
+            background: white;
+            padding: var(--space-8);
+            border-radius: var(--radius-2xl);
+            color: var(--secondary-800);
+            box-shadow: var(--shadow-2xl);
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-6);
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: var(--space-2);
+            font-weight: var(--font-weight-semibold);
+            color: var(--secondary-700);
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: var(--space-4);
+            border: 2px solid var(--secondary-200);
+            border-radius: var(--radius-lg);
+            font-size: var(--font-size-base);
+            font-family: inherit;
+            transition: all var(--transition-fast);
+            background: white;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-500);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        .form-group input.error,
+        .form-group textarea.error {
+            border-color: var(--danger-500);
+        }
+        
+        .form-group .error-message {
+            color: var(--danger-500);
+            font-size: var(--font-size-sm);
+            margin-top: var(--space-1);
+            display: none;
+        }
+        
+        .form-group .error-message.show {
+            display: block;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-4);
+        }
+        
+        /* ============================================
+           FOOTER
+        ============================================ */
+        .footer {
+            background: var(--secondary-900);
+            color: white;
+            padding: var(--space-16) 0 var(--space-8);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-12);
+            margin-bottom: var(--space-12);
+        }
+        
+        .footer-col h4 {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--space-6);
+            color: white;
+            position: relative;
+            padding-bottom: var(--space-3);
+        }
+        
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-500), var(--accent-500));
+            border-radius: var(--radius-full);
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: var(--space-3);
+        }
+        
+        .footer-col ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: all var(--transition-fast);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--accent-500);
+            padding-left: var(--space-2);
+        }
+        
+        .footer-col ul li a i {
+            font-size: var(--font-size-xs);
+        }
+        
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: var(--leading-relaxed);
+            margin-bottom: var(--space-4);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--space-8);
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: var(--space-2);
+        }
+        
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-4);
+            margin-top: var(--space-6);
+            flex-wrap: wrap;
+        }
+        
+        .payment-methods i {
+            font-size: var(--font-size-3xl);
+            color: rgba(255, 255, 255, 0.7);
+            transition: all var(--transition-fast);
+        }
+        
+        .payment-methods i:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: var(--font-size-xl);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-fast);
+            z-index: var(--z-popover);
+            box-shadow: var(--shadow-lg);
+            border: none;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        /* ============================================
+           CART MODAL
+        ============================================ */
+        .cart-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            z-index: var(--z-modal-backdrop);
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition);
+        }
+        
+        .cart-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .cart-modal {
+            position: fixed;
+            top: 0;
+            right: -450px;
+            width: 450px;
+            max-width: 100%;
+            height: 100vh;
+            background: white;
+            box-shadow: var(--shadow-2xl);
+            z-index: var(--z-modal);
+            transition: right var(--transition-slow) cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .cart-modal.active {
+            right: 0;
+        }
+        
+        .cart-header {
+            padding: var(--space-6);
+            background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-700) 100%);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        
+        .cart-header h3 {
+            font-size: var(--font-size-xl);
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+        }
+        
+        .close-cart {
+            font-size: var(--font-size-2xl);
+            cursor: pointer;
+            transition: transform var(--transition-fast);
+            background: none;
+            border: none;
+            color: white;
+            padding: var(--space-2);
+            border-radius: var(--radius-full);
+        }
+        
+        .close-cart:hover {
+            transform: rotate(90deg);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: var(--space-6);
+        }
+        
+        .cart-items::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .cart-items::-webkit-scrollbar-track {
+            background: var(--secondary-100);
+            border-radius: var(--radius-full);
+        }
+        
+        .cart-items::-webkit-scrollbar-thumb {
+            background: var(--primary-500);
+            border-radius: var(--radius-full);
+        }
+        
+        .cart-item {
+            display: flex;
+            gap: var(--space-4);
+            padding: var(--space-4);
+            border-bottom: 1px solid var(--secondary-200);
+            animation: slideInDown 0.3s ease-out;
+        }
+        
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+        
+        .cart-item-image {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary-100);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+        
+        .cart-item-image img {
+            max-width: 60px;
+            max-height: 60px;
+            object-fit: contain;
+        }
+        
+        .cart-item-info {
+            flex: 1;
+            min-width: 0;
+        }
+        
+        .cart-item-name {
+            font-weight: var(--font-weight-semibold);
+            color: var(--secondary-800);
+            margin-bottom: var(--space-2);
+            font-size: var(--font-size-sm);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .cart-item-price {
+            color: var(--primary-600);
+            font-weight: var(--font-weight-bold);
+            font-size: var(--font-size-base);
+        }
+        
+        .cart-item-quantity {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            margin-top: var(--space-3);
+        }
+        
+        .qty-btn {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--secondary-300);
+            background: white;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-lg);
+            color: var(--secondary-600);
+        }
+        
+        .qty-btn:hover {
+            background: var(--primary-600);
+            color: white;
+            border-color: var(--primary-600);
+        }
+        
+        .remove-item {
+            color: var(--danger-500);
+            cursor: pointer;
+            font-size: var(--font-size-lg);
+            transition: all var(--transition-fast);
+            padding: var(--space-2);
+            border-radius: var(--radius-md);
+        }
+        
+        .remove-item:hover {
+            background: var(--danger-50);
+            transform: scale(1.2);
+        }
+        
+        .cart-footer {
+            padding: var(--space-6);
+            border-top: 1px solid var(--secondary-200);
+            background: var(--secondary-50);
+            flex-shrink: 0;
+        }
+        
+        .cart-summary {
+            margin-bottom: var(--space-6);
+        }
+        
+        .cart-summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--space-3);
+            font-size: var(--font-size-base);
+            color: var(--secondary-600);
+        }
+        
+        .cart-summary-row.total {
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--secondary-800);
+            padding-top: var(--space-3);
+            border-top: 2px solid var(--secondary-300);
+            margin-top: var(--space-3);
+        }
+        
+        .cart-summary-row.total span:last-child {
+            color: var(--primary-600);
+        }
+        
+        .btn-checkout {
+            width: 100%;
+            padding: var(--space-4);
+            background: linear-gradient(135deg, var(--success-500) 0%, var(--success-600) 100%);
+            color: white;
+            border: none;
+            border-radius: var(--radius-xl);
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-bold);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-3);
+        }
+        
+        .btn-checkout:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-checkout:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .empty-cart {
+            text-align: center;
+            padding: var(--space-12) var(--space-6);
+            color: var(--secondary-500);
+        }
+        
+        .empty-cart i {
+            font-size: var(--font-size-6xl);
+            margin-bottom: var(--space-6);
+            opacity: 0.3;
+            color: var(--secondary-400);
+        }
+        
+        .empty-cart h4 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--space-3);
+            color: var(--secondary-700);
+        }
+        
+        .empty-cart p {
+            margin-bottom: var(--space-6);
+        }
+        
+        /* ============================================
+           WHATSAPP FLOAT
+        ============================================ */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 100px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-3xl);
+            color: white;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: var(--z-popover);
+            transition: all var(--transition-fast);
+            animation: whatsappPulse 2s infinite;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        
+        @keyframes whatsappPulse {
+            0% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 30px rgba(37, 211, 102, 0.6);
+            }
+            100% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            }
+        }
+        
+        /* ============================================
+           NOTIFICATIONS
+        ============================================ */
+        .notification-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: var(--z-tooltip);
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-3);
+        }
+        
+        .notification {
+            background: white;
+            padding: var(--space-4) var(--space-6);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            min-width: 300px;
+            max-width: 400px;
+            transform: translateX(150%);
+            transition: all var(--transition-slow) cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border-left: 4px solid var(--success-500);
+        }
+        
+        .notification.active {
+            transform: translateX(0);
+        }
+        
+        .notification.error {
+            border-left-color: var(--danger-500);
+        }
+        
+        .notification.warning {
+            border-left-color: var(--warning-500);
+        }
+        
+        .notification.info {
+            border-left-color: var(--primary-500);
+        }
+        
+        .notification-icon {
+            font-size: var(--font-size-xl);
+            flex-shrink: 0;
+        }
+        
+        .notification.success .notification-icon {
+            color: var(--success-500);
+        }
+        
+        .notification.error .notification-icon {
+            color: var(--danger-500);
+        }
+        
+        .notification.warning .notification-icon {
+            color: var(--warning-500);
+        }
+        
+        .notification.info .notification-icon {
+            color: var(--primary-500);
+        }
+        
+        .notification-message {
+            flex: 1;
+            color: var(--secondary-700);
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .notification-close {
+            background: none;
+            border: none;
+            font-size: var(--font-size-lg);
+            color: var(--secondary-400);
+            cursor: pointer;
+            padding: var(--space-1);
+            transition: color var(--transition-fast);
+        }
+        
+        .notification-close:hover {
+            color: var(--secondary-600);
+        }
+        
+        /* ============================================
+           LOADING SPINNER
+        ============================================ */
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid var(--secondary-200);
+            border-top-color: var(--primary-500);
+            border-radius: var(--radius-full);
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        /* ============================================
+           RESPONSIVE DESIGN
+        ============================================ */
+        @media (max-width: 1200px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-text {
+                order: 2;
+            }
+            
+            .hero-image {
+                order: 1;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            
+            .hero-stats {
+                justify-content: center;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cart-modal {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .whatsapp-float {
+                right: 30px;
+                bottom: 100px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-top-info {
+                justify-content: center;
+                width: 100%;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: var(--space-6);
+                box-shadow: var(--shadow-xl);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: all var(--transition);
+            }
+            
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .hero {
+                padding: var(--space-16) 0 var(--space-12);
+                min-height: auto;
+            }
+            
+            .hero-title {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: var(--space-4);
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+            
+            .countdown {
+                gap: var(--space-3);
+            }
+            
+            .countdown-item {
+                padding: var(--space-4) var(--space-6);
+                min-width: 70px;
+            }
+            
+            .countdown-number {
+                font-size: var(--font-size-2xl);
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-col h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            :root {
+                --font-size-5xl: 2.5rem;
+                --font-size-4xl: 2rem;
+                --font-size-3xl: 1.75rem;
+            }
+            
+            .container {
+                padding: 0 var(--space-3);
+            }
+            
+            .nav-container {
+                padding: var(--space-3) var(--space-4);
+            }
+            
+            .logo {
+                font-size: var(--font-size-xl);
+            }
+            
+            .section-title {
+                font-size: var(--font-size-2xl);
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .promo-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .countdown {
+                flex-wrap: wrap;
+            }
+            
+            .countdown-item {
+                min-width: 60px;
+                padding: var(--space-3) var(--space-4);
+            }
+            
+            .contact-form {
+                padding: var(--space-6);
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: var(--font-size-2xl);
+                bottom: 90px;
+            }
+            
+            .back-to-top {
+                width: 45px;
+                height: 45px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .notification {
+                min-width: 280px;
+                font-size: var(--font-size-sm);
+            }
+        }
+        
+        /* ============================================
+           PRINT STYLES
+        ============================================ */
+        @media print {
+            .header,
+            .footer,
+            .cart-modal,
+            .cart-overlay,
+            .whatsapp-float,
+            .back-to-top,
+            .notification-container,
+            .filters,
+            .hero-image {
+                display: none !important;
+            }
+            
+            body {
+                background: white;
+                color: black;
+            }
+            
+            .hero {
+                background: white;
+                color: black;
+                padding: var(--space-8) 0;
+            }
+            
+            .hero-title {
+                color: black;
+            }
+            
+            .product-card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+        
+        /* ============================================
+           DARK MODE (Optional Feature)
+        ============================================ */
+        @media (prefers-color-scheme: dark) {
+            /* Uncomment to enable dark mode support
+            :root {
+                --secondary-50: #0f172a;
+                --secondary-100: #1e293b;
+                --secondary-200: #334155;
+                --secondary-500: #94a3b8;
+                --secondary-600: #cbd5e1;
+                --secondary-700: #e2e8f0;
+                --secondary-800: #f1f5f9;
+                --secondary-900: #f8fafc;
+            }
+            
+            body {
+                background: var(--secondary-900);
+                color: var(--secondary-100);
+            }
+            
+            .header {
+                background: rgba(15, 23, 42, 0.95);
+            }
+            
+            .product-card,
+            .testimonial-card,
+            .contact-form {
+                background: var(--secondary-800);
+            }
+            */
+        }
+        
+        /* ============================================
+           REDUCED MOTION
+        ============================================ */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- ============================================
+         HEADER
+    ============================================ -->
+    <header class="header" id="header" role="banner">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-info">
+                    <span><i class="fas fa-truck"></i> Envío gratis en compras +$500.000 COP</span>
+                    <span><i class="fas fa-phone"></i> 01 8000 123 456</span>
+                </div>
+                <div class="header-top-info">
+                    <span><i class="fas fa-clock"></i> Lun-Sáb: 8AM - 8PM</span>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-container" role="navigation" aria-label="Menú principal">
+            <a href="#" class="logo" aria-label="TecnoMóvil Colombia - Inicio">
+                <i class="fas fa-mobile-alt logo-icon"></i>
+                <span>TecnoMóvil</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#productos">Celulares</a></li>
+                <li><a href="#promociones">Promociones</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="cart-trigger" id="cartTrigger" aria-label="Ver carrito de compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="#productos" class="btn btn-primary btn-sm hidden-mobile">Ver Ofertas</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+    ============================================ -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="inicio" aria-label="Sección principal">
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-badge">🎉 Ofertas de Lanzamiento</span>
+                        <h1 class="hero-title">Los mejores <span>celulares</span> al mejor precio en Colombia</h1>
+                        <p class="hero-description">Encuentra smartphones de gama alta, media y económica con promociones exclusivas, pago seguro y envío rápido a todo el país.</p>
+                        <div class="hero-buttons">
+                            <a href="#productos" class="btn btn-accent btn-lg">
+                                <i class="fas fa-shopping-bag"></i> Ver Celulares
+                            </a>
+                            <a href="#promociones" class="btn btn-secondary btn-lg">
+                                <i class="fas fa-percent"></i> Promociones
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" data-count="10000">0</div>
+                                <div class="hero-stat-label">Clientes Felices</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" data-count="500">0</div>
+                                <div class="hero-stat-label">Productos</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" data-count="32">0</div>
+                                <div class="hero-stat-label">Departamentos</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-image-glow"></div>
+                        <div class="hero-image-container">
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff23?w=600&h=600&fit=crop" alt="Celulares modernos Samsung, iPhone, Xiaomi" loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <div class="filters" role="search" aria-label="Filtros de productos">
+            <div class="container">
+                <div class="filter-container" id="filterContainer">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-th-large"></i> Todos
+                    </button>
+                    <button class="filter-btn" data-filter="alta">
+                        <i class="fas fa-crown"></i> Gama Alta
+                    </button>
+                    <button class="filter-btn" data-filter="media">
+                        <i class="fas fa-star"></i> Gama Media
+                    </button>
+                    <button class="filter-btn" data-filter="economica">
+                        <i class="fas fa-tag"></i> Económicos
+                    </button>
+                    <button class="filter-btn" data-filter="promocion">
+                        <i class="fas fa-fire"></i> En Promoción
+                    </button>
+                    <button class="filter-btn" data-filter="nuevo">
+                        <i class="fas fa-sparkles"></i> Nuevos
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Section -->
+        <section class="products" id="productos" aria-label="Catálogo de productos">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Nuestros Celulares</h2>
+                    <p class="section-subtitle">Descubre la mejor selección de smartphones con los precios más competitivos del mercado colombiano</p>
+                </div>
+                <div class="products-grid" id="productsGrid" role="list">
+                    <!-- Products loaded via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions Section -->
+        <section class="promotions" id="promociones" aria-label="Promociones especiales">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Promociones Especiales</h2>
+                    <p class="section-subtitle">Aprovecha nuestras ofertas por tiempo limitado y ahorra en tu próximo celular</p>
+                </div>
+                <div class="promo-grid">
+                    <div class="promo-card animate-on-scroll">
+                        <div class="promo-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Envío Gratis</h3>
+                        <p>En compras superiores a $500.000 COP a toda Colombia</p>
+                    </div>
+                    <div class="promo-card animate-on-scroll" style="animation-delay: 0.1s">
+                        <div class="promo-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Accesorios Gratis</h3>
+                        <p>Recibe funda y protector de pantalla en compras seleccionadas</p>
+                    </div>
+                    <div class="promo-card animate-on-scroll" style="animation-delay: 0.2s">
+                        <div class="promo-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Cuotas Sin Interés</h3>
+                        <p>Hasta 12 cuotas sin interés con tarjetas participantes</p>
+                    </div>
+                    <div class="promo-card animate-on-scroll" style="animation-delay: 0.3s">
+                        <div class="promo-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Garantía Extendida</h3>
+                        <p>12 meses de garantía en todos nuestros equipos</p>
+                    </div>
+                </div>
+                <div class="countdown" id="countdown" aria-label="Cuenta regresiva de promoción">
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="days">00</div>
+                        <div class="countdown-label">Días</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="hours">00</div>
+                        <div class="countdown-label">Horas</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="minutes">00</div>
+                        <div class="countdown-label">Minutos</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="seconds">00</div>
+                        <div class="countdown-label">Segundos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits" id="beneficios" aria-label="Beneficios de compra">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">¿Por qué comprar con nosotros?</h2>
+                    <p class="section-subtitle">Tu satisfacción y confianza son nuestra prioridad</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>Pago 100% Seguro</h3>
+                        <p>Transacciones protegidas con encriptación SSL de 256 bits</p>
+                    </div>
+                    <div class="benefit-card animate-on-scroll" style="animation-delay: 0.1s">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Envíos Rápidos</h3>
+                        <p>Entrega en 2-5 días hábiles a todo el país con rastreo</p>
+                    </div>
+                    <div class="benefit-card animate-on-scroll" style="animation-delay: 0.2s">
+                        <div class="benefit-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Productos Originales</h3>
+                        <p>Todos nuestros equipos son 100% originales y sellados</p>
+                    </div>
+                    <div class="benefit-card animate-on-scroll" style="animation-delay: 0.3s">
+                        <div class="benefit-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Soporte WhatsApp</h3>
+                        <p>Atención personalizada de lunes a sábado 8AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" aria-label="Testimonios de clientes">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                    <p class="section-subtitle">Más de 10,000 clientes satisfechos en toda Colombia</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card animate-on-scroll">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Excelente servicio, mi celular llegó rápido y en perfecto estado. El proceso de compra fue muy fácil y la atención al cliente es increíble. Definitivamente volveré a comprar.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">L</div>
+                            <div class="author-info">
+                                <h4>Laura Martínez</h4>
+                                <p>Bogotá, Cundinamarca</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll" style="animation-delay: 0.1s">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Muy buenos precios y promociones, volveré a comprar. Comparé en varias tiendas y aquí encontré el mejor precio para mi Samsung Galaxy. Recomendado 100%.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <h4>Andrés Rodríguez</h4>
+                                <p>Medellín, Antioquia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll" style="animation-delay: 0.2s">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">La garantía es real, tuve un inconveniente y lo solucionaron de inmediato. Confío plenamente en esta tienda para mis próximas compras de tecnología.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">C</div>
+                            <div class="author-info">
+                                <h4>Carolina Gómez</h4>
+                                <p>Cali, Valle del Cauca</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq" aria-label="Preguntas frecuentes">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Preguntas Frecuentes</h2>
+                    <p class="section-subtitle">Resolvemos tus dudas antes de comprar</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Los celulares son nuevos y originales?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Sí, todos nuestros celulares son 100% nuevos, originales y sellados de fábrica. Trabajamos directamente con distribuidores autorizados de las marcas Samsung, Xiaomi, Motorola, Apple, Honor y Realme. Cada equipo viene con su garantía internacional y todos los accesorios originales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Hacen envíos a toda Colombia?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>¡Sí! Realizamos envíos a los 32 departamentos de Colombia. El tiempo de entrega varía entre 2 a 5 días hábiles dependiendo de la ubicación. Ofrecemos envío gratis en compras superiores a $500.000 COP.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Qué métodos de pago aceptan?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Aceptamos múltiples métodos de pago: tarjetas de crédito y débito (Visa, MasterCard, American Express), PSE, transferencias bancarias, Nequi, Daviplata, y pago contra entrega en ciudades principales. También ofrecemos financiación hasta 12 cuotas sin interés.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Los equipos tienen garantía?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Todos nuestros productos cuentan con 12 meses de garantía directa con el fabricante. Además, ofrecemos 30 días de garantía por defectos de fabricación cubiertos por TecnoMóvil. Conserva tu factura y sello de garantía para hacerla válida.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Puedo pagar a cuotas?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Sí, ofrecemos financiación hasta 12 cuotas sin interés con tarjetas de crédito de Bancolombia, BBVA, Davivienda y Banco de Bogotá. También trabajamos con Addi y Fincomercio para opciones de crédito adicionales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <span>¿Cuánto tarda el envío?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>El tiempo de entrega depende de tu ubicación: Bogotá y Medellín (1-2 días), ciudades principales (2-3 días), municipios menores (3-5 días). Todos los envíos son rastreables y contarás con un número de guía para seguir tu pedido.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contacto" aria-label="Contacto">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Contáctanos</h2>
+                    <p class="section-subtitle">Estamos aquí para ayudarte en tu compra</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll">
+                        <h3>Información de Contacto</h3>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+57 300 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Correo Electrónico</h4>
+                                <p>ventas@tecnomovilcolombia.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Cobertura</h4>
+                                <p>Envíos a toda Colombia</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Sábado: 8:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form animate-on-scroll">
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">Nombre Completo *</label>
+                                <input type="text" id="name" name="name" placeholder="Tu nombre" required aria-required="true">
+                                <span class="error-message">Por favor ingresa tu nombre</span>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Correo Electrónico *</label>
+                                    <input type="email" id="email" name="email" placeholder="tu@email.com" required aria-required="true">
+                                    <span class="error-message">Por favor ingresa un correo válido</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Teléfono *</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+57 300 123 4567" required aria-required="true">
+                                    <span class="error-message">Por favor ingresa tu teléfono</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Asunto</label>
+                                <select id="subject" name="subject">
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="compra">Consulta de compra</option>
+                                    <option value="garantia">Garantía</option>
+                                    <option value="envio">Estado de envío</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje *</label>
+                                <textarea id="message" name="message" placeholder="¿En qué podemos ayudarte?" required aria-required="true"></textarea>
+                                <span class="error-message">Por favor ingresa tu mensaje</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block btn-lg">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+    ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <h4>TecnoMóvil Colombia</h4>
+                    <p>Tu tienda de confianza para comprar celulares en Colombia. Productos originales, mejores precios y envío rápido a todo el país.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                        <li><a href="#productos"><i class="fas fa-chevron-right"></i> Celulares</a></li>
+                        <li><a href="#promociones"><i class="fas fa-chevron-right"></i> Promociones</a></li>
+                        <li><a href="#faq"><i class="fas fa-chevron-right"></i> Preguntas Frecuentes</a></li>
+                        <li><a href="#contacto"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Políticas</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Política de Garantía</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Términos y Condiciones</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Política de Privacidad</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Política de Devoluciones</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Política de Envíos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Métodos de Pago</h4>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" title="MasterCard"></i>
+                        <i class="fab fa-cc-amex" title="American Express"></i>
+                        <i class="fas fa-university" title="Transferencia"></i>
+                        <i class="fas fa-money-bill-wave" title="Contra entrega"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TecnoMóvil Colombia. Todos los derechos reservados.</p>
+                <p>Nit: 900.123.456-7 | Bogotá, Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         CART MODAL
+    ============================================ -->
+    <div class="cart-overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Carrito de compras"></div>
+    <div class="cart-modal" id="cartModal" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Tu Carrito</h3>
+            <button class="close-cart" id="closeCart" aria-label="Cerrar carrito">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems" role="list">
+            <!-- Cart items loaded via JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0 COP</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Envío</span>
+                    <span id="cartShipping">$0 COP</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Total</span>
+                    <span id="cartTotal">$0 COP</span>
+                </div>
+            </div>
+            <button class="btn-checkout" id="checkoutBtn" disabled>
+                <i class="fab fa-whatsapp"></i> Finalizar Compra
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         WHATSAPP FLOAT
+    ============================================ -->
+    <a href="https://wa.me/573001234567" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ============================================
+         BACK TO TOP
+    ============================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================
+         NOTIFICATIONS
+    ============================================ -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <!-- ============================================
+         JAVASCRIPT
+    ============================================ -->
+    <script>
+        // ============================================
+        // MODULE PATTERN - Encapsulation
+        // ============================================
+        const TecnoMovilApp = (function() {
+            'use strict';
+            
+            // ============================================
+            // CONFIGURATION
+            // ============================================
+            const CONFIG = {
+                whatsappNumber: '573001234567',
+                freeShippingThreshold: 500000,
+                shippingCost: 15000,
+                animationDuration: 300,
+                notificationDuration: 4000,
+                countdownDays: 3,
+                storageKeys: {
+                    cart: 'tecnomovil_cart',
+                    wishlist: 'tecnomovil_wishlist',
+                    viewedProducts: 'tecnomovil_viewed'
+                }
+            };
+            
+            // ============================================
+            // STATE MANAGEMENT
+            // ============================================
+            const state = {
+                cart: [],
+                wishlist: [],
+                viewedProducts: [],
+                isCartOpen: false,
+                isMobileMenuOpen: false,
+                currentFilter: 'all'
+            };
+            
+            // ============================================
+            // PRODUCT DATA
+            // ============================================
+            const products = [
+                {
+                    id: 1,
+                    name: "Samsung Galaxy S24 Ultra",
+                    brand: "Samsung",
+                    price: 5299900,
+                    oldPrice: 5999900,
+                    discount: 12,
+                    image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "12GB", camera: "200MP", battery: "5000mAh", screen: "6.8\" AMOLED" },
+                    category: "alta",
+                    badge: "promocion",
+                    stock: 15,
+                    rating: 4.9,
+                    reviews: 234
+                },
+                {
+                    id: 2,
+                    name: "iPhone 15 Pro Max",
+                    brand: "Apple",
+                    price: 6499900,
+                    oldPrice: 6999900,
+                    discount: 7,
+                    image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "48MP", battery: "4422mAh", screen: "6.7\" OLED" },
+                    category: "alta",
+                    badge: "nuevo",
+                    stock: 8,
+                    rating: 4.8,
+                    reviews: 189
+                },
+                {
+                    id: 3,
+                    name: "Xiaomi 13T Pro",
+                    brand: "Xiaomi",
+                    price: 2899900,
+                    oldPrice: 3299900,
+                    discount: 12,
+                    image: "https://images.unsplash.com/photo-1598327105666-5b89351aff23?w=300&h=300&fit=crop",
+                    specs: { storage: "512GB", ram: "12GB", camera: "50MP", battery: "5000mAh", screen: "6.67\" AMOLED" },
+                    category: "alta",
+                    badge: "promocion",
+                    stock: 22,
+                    rating: 4.7,
+                    reviews: 156
+                },
+                {
+                    id: 4,
+                    name: "Samsung Galaxy A55",
+                    brand: "Samsung",
+                    price: 1899900,
+                    oldPrice: 2199900,
+                    discount: 14,
+                    image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "50MP", battery: "5000mAh", screen: "6.6\" AMOLED" },
+                    category: "media",
+                    badge: "promocion",
+                    stock: 35,
+                    rating: 4.6,
+                    reviews: 312
+                },
+                {
+                    id: 5,
+                    name: "Xiaomi Redmi Note 13 Pro",
+                    brand: "Xiaomi",
+                    price: 1549900,
+                    oldPrice: 1799900,
+                    discount: 14,
+                    image: "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "200MP", battery: "5100mAh", screen: "6.67\" AMOLED" },
+                    category: "media",
+                    badge: "promocion",
+                    stock: 42,
+                    rating: 4.5,
+                    reviews: 278
+                },
+                {
+                    id: 6,
+                    name: "Motorola Edge 40",
+                    brand: "Motorola",
+                    price: 1699900,
+                    oldPrice: 1999900,
+                    discount: 15,
+                    image: "https://images.unsplash.com/photo-1574676640943-95f5760235b1?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "50MP", battery: "4400mAh", screen: "6.55\" OLED" },
+                    category: "media",
+                    badge: "hot",
+                    stock: 18,
+                    rating: 4.4,
+                    reviews: 145
+                },
+                {
+                    id: 7,
+                    name: "Honor X8b",
+                    brand: "Honor",
+                    price: 1199900,
+                    oldPrice: 1399900,
+                    discount: 14,
+                    image: "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "100MP", battery: "4500mAh", screen: "6.7\" LCD" },
+                    category: "media",
+                    badge: "nuevo",
+                    stock: 28,
+                    rating: 4.3,
+                    reviews: 98
+                },
+                {
+                    id: 8,
+                    name: "Realme 11 Pro",
+                    brand: "Realme",
+                    price: 1399900,
+                    oldPrice: 1599900,
+                    discount: 13,
+                    image: "https://images.unsplash.com/photo-1592899677712-a5a25450336b?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "8GB", camera: "100MP", battery: "5000mAh", screen: "6.7\" AMOLED" },
+                    category: "media",
+                    badge: "",
+                    stock: 31,
+                    rating: 4.4,
+                    reviews: 167
+                },
+                {
+                    id: 9,
+                    name: "Samsung Galaxy A15",
+                    brand: "Samsung",
+                    price: 899900,
+                    oldPrice: 1099900,
+                    discount: 18,
+                    image: "https://images.unsplash.com/photo-1556656793-02715d8dd6f8?w=300&h=300&fit=crop",
+                    specs: { storage: "128GB", ram: "6GB", camera: "50MP", battery: "5000mAh", screen: "6.5\" AMOLED" },
+                    category: "economica",
+                    badge: "promocion",
+                    stock: 56,
+                    rating: 4.2,
+                    reviews: 423
+                },
+                {
+                    id: 10,
+                    name: "Xiaomi Redmi 13C",
+                    brand: "Xiaomi",
+                    price: 649900,
+                    oldPrice: 799900,
+                    discount: 19,
+                    image: "https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=300&h=300&fit=crop",
+                    specs: { storage: "128GB", ram: "4GB", camera: "50MP", battery: "5000mAh", screen: "6.74\" LCD" },
+                    category: "economica",
+                    badge: "promocion",
+                    stock: 64,
+                    rating: 4.1,
+                    reviews: 389
+                },
+                {
+                    id: 11,
+                    name: "Motorola G84",
+                    brand: "Motorola",
+                    price: 1299900,
+                    oldPrice: 1499900,
+                    discount: 13,
+                    image: "https://images.unsplash.com/photo-1512054502232-10a0a035d672?w=300&h=300&fit=crop",
+                    specs: { storage: "256GB", ram: "12GB", camera: "50MP", battery: "5000mAh", screen: "6.5\" OLED" },
+                    category: "media",
+                    badge: "",
+                    stock: 25,
+                    rating: 4.3,
+                    reviews: 134
+                },
+                {
+                    id: 12,
+                    name: "iPhone 13",
+                    brand: "Apple",
+                    price: 3499900,
+                    oldPrice: 3999900,
+                    discount: 13,
+                    image: "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=300&h=300&fit=crop",
+                    specs: { storage: "128GB", ram: "6GB", camera: "12MP", battery: "3240mAh", screen: "6.1\" OLED" },
+                    category: "alta",
+                    badge: "promocion",
+                    stock: 12,
+                    rating: 4.7,
+                    reviews: 567
+                }
+            ];
+            
+            // ============================================
+            // UTILITY FUNCTIONS
+            // ============================================
+            const utils = {
+                formatPrice(price) {
+                    return '$' + price.toLocaleString('es-CO') + ' COP';
+                },
+                
+                debounce(func, wait) {
+                    let timeout;
+                    return function executedFunction(...args) {
+                        const later = () => {
+                            clearTimeout(timeout);
+                            func(...args);
+                        };
+                        clearTimeout(timeout);
+                        timeout = setTimeout(later, wait);
+                    };
+                },
+                
+                throttle(func, limit) {
+                    let inThrottle;
+                    return function(...args) {
+                        if (!inThrottle) {
+                            func.apply(this, args);
+                            inThrottle = true;
+                            setTimeout(() => inThrottle = false, limit);
+                        }
+                    };
+                },
+                
+                generateId() {
+                    return Date.now().toString(36) + Math.random().toString(36).substr(2);
+                },
+                
+                sleep(ms) {
+                    return new Promise(resolve => setTimeout(resolve, ms));
+                },
+                
+                isValidEmail(email) {
+                    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+                },
+                
+                isValidPhone(phone) {
+                    return /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/.test(phone);
+                },
+                
+                truncateText(text, maxLength) {
+                    if (text.length <= maxLength) return text;
+                    return text.substring(0, maxLength) + '...';
+                },
+                
+                getLocalStorage(key) {
+                    try {
+                        const item = localStorage.getItem(key);
+                        return item ? JSON.parse(item) : null;
+                    } catch (e) {
+                        console.error('Error reading from localStorage:', e);
+                        return null;
+                    }
+                },
+                
+                setLocalStorage(key, value) {
+                    try {
+                        localStorage.setItem(key, JSON.stringify(value));
+                        return true;
+                    } catch (e) {
+                        console.error('Error writing to localStorage:', e);
+                        return false;
+                    }
+                }
+            };
+            
+            // ============================================
+            // NOTIFICATION SYSTEM
+            // ============================================
+            const notifications = {
+                container: null,
+                
+                init() {
+                    this.container = document.getElementById('notificationContainer');
+                },
+                
+                show(message, type = 'success', duration = CONFIG.notificationDuration) {
+                    const notification = document.createElement('div');
+                    notification.className = `notification ${type}`;
+                    notification.setAttribute('role', 'alert');
+                    
+                    const icons = {
+                        success: 'fa-check-circle',
+                        error: 'fa-exclamation-circle',
+                        warning: 'fa-exclamation-triangle',
+                        info: 'fa-info-circle'
+                    };
+                    
+                    notification.innerHTML = `
+                        <i class="fas ${icons[type]} notification-icon"></i>
+                        <span class="notification-message">${message}</span>
+                        <button class="notification-close" aria-label="Cerrar notificación">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    `;
+                    
+                    this.container.appendChild(notification);
+                    
+                    // Trigger animation
+                    setTimeout(() => notification.classList.add('active'), 10);
+                    
+                    // Close button
+                    notification.querySelector('.notification-close').addEventListener('click', () => {
+                        this.close(notification);
+                    });
+                    
+                    // Auto close
+                    setTimeout(() => {
+                        this.close(notification);
+                    }, duration);
+                },
+                
+                close(notification) {
+                    notification.classList.remove('active');
+                    setTimeout(() => {
+                        notification.remove();
+                    }, CONFIG.animationDuration);
+                }
+            };
+            
+            // ============================================
+            // CART MANAGEMENT
+            // ============================================
+            const cart = {
+                modal: null,
+                overlay: null,
+                itemsContainer: null,
+                countElement: null,
+                totalElement: null,
+                subtotalElement: null,
+                shippingElement: null,
+                checkoutBtn: null,
+                
+                init() {
+                    this.modal = document.getElementById('cartModal');
+                    this.overlay = document.getElementById('cartOverlay');
+                    this.itemsContainer = document.getElementById('cartItems');
+                    this.countElement = document.getElementById('cartCount');
+                    this.totalElement = document.getElementById('cartTotal');
+                    this.subtotalElement = document.getElementById('cartSubtotal');
+                    this.shippingElement = document.getElementById('cartShipping');
+                    this.checkoutBtn = document.getElementById('checkoutBtn');
+                    
+                    // Load cart from storage
+                    const savedCart = utils.getLocalStorage(CONFIG.storageKeys.cart);
+                    if (savedCart) {
+                        state.cart = savedCart;
+                    }
+                    
+                    this.updateUI();
+                    this.setupEventListeners();
+                },
+                
+                setupEventListeners() {
+                    document.getElementById('cartTrigger').addEventListener('click', () => this.toggle());
+                    document.getElementById('closeCart').addEventListener('click', () => this.close());
+                    this.overlay.addEventListener('click', () => this.close());
+                    
+                    document.getElementById('checkoutBtn').addEventListener('click', () => this.checkout());
+                    
+                    // Keyboard navigation
+                    document.addEventListener('keydown', (e) => {
+                        if (e.key === 'Escape' && state.isCartOpen) {
+                            this.close();
+                        }
+                    });
+                },
+                
+                toggle() {
+                    state.isCartOpen = !state.isCartOpen;
+                    this.modal.classList.toggle('active', state.isCartOpen);
+                    this.overlay.classList.toggle('active', state.isCartOpen);
+                    document.body.style.overflow = state.isCartOpen ? 'hidden' : '';
+                    
+                    if (state.isCartOpen) {
+                        this.modal.focus();
+                    }
+                },
+                
+                open() {
+                    state.isCartOpen = true;
+                    this.modal.classList.add('active');
+                    this.overlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                },
+                
+                close() {
+                    state.isCartOpen = false;
+                    this.modal.classList.remove('active');
+                    this.overlay.classList.remove('active');
+                    document.body.style.overflow = '';
+                },
+                
+                add(productId, quantity = 1) {
+                    const product = products.find(p => p.id === productId);
+                    if (!product) return false;
+                    
+                    if (product.stock < quantity) {
+                        notifications.show('No hay suficiente stock disponible', 'error');
+                        return false;
+                    }
+                    
+                    const existingItem = state.cart.find(item => item.id === productId);
+                    
+                    if (existingItem) {
+                        if (existingItem.quantity + quantity > product.stock) {
+                            notifications.show('No hay suficiente stock disponible', 'error');
+                            return false;
+                        }
+                        existingItem.quantity += quantity;
+                    } else {
+                        state.cart.push({
+                            ...product,
+                            quantity
+                        });
+                    }
+                    
+                    this.save();
+                    this.updateUI();
+                    notifications.show(`${product.name} agregado al carrito`);
+                    return true;
+                },
+                
+                remove(productId) {
+                    state.cart = state.cart.filter(item => item.id !== productId);
+                    this.save();
+                    this.updateUI();
+                    notifications.show('Producto eliminado del carrito');
+                },
+                
+                updateQuantity(productId, change) {
+                    const item = state.cart.find(item => item.id === productId);
+                    const product = products.find(p => p.id === productId);
+                    
+                    if (item && product) {
+                        const newQuantity = item.quantity + change;
+                        
+                        if (newQuantity <= 0) {
+                            this.remove(productId);
+                            return;
+                        }
+                        
+                        if (newQuantity > product.stock) {
+                            notifications.show('No hay suficiente stock disponible', 'error');
+                            return;
+                        }
+                        
+                        item.quantity = newQuantity;
+                        this.save();
+                        this.updateUI();
+                    }
+                },
+                
+                clear() {
+                    state.cart = [];
+                    this.save();
+                    this.updateUI();
+                },
+                
+                save() {
+                    utils.setLocalStorage(CONFIG.storageKeys.cart, state.cart);
+                },
+                
+                getTotal() {
+                    return state.cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                },
+                
+                getSubtotal() {
+                    return this.getTotal();
+                },
+                
+                getShipping() {
+                    const total = this.getTotal();
+                    return total >= CONFIG.freeShippingThreshold ? 0 : CONFIG.shippingCost;
+                },
+                
+                getTotalWithShipping() {
+                    return this.getSubtotal() + this.getShipping();
+                },
+                
+                getItemCount() {
+                    return state.cart.reduce((sum, item) => sum + item.quantity, 0);
+                },
+                
+                updateUI() {
+                    const itemCount = this.getItemCount();
+                    this.countElement.textContent = itemCount;
+                    this.countElement.style.display = itemCount > 0 ? 'flex' : 'none';
+                    
+                    if (state.cart.length === 0) {
+                        this.itemsContainer.innerHTML = `
+                            <div class="empty-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                                <h4>Tu carrito está vacío</h4>
+                                <p>Agrega productos para comenzar tu compra</p>
+                                <a href="#productos" class="btn btn-primary" onclick="TecnoMovilApp.cart.close()">
+                                    <i class="fas fa-shopping-bag"></i> Ver Productos
+                                </a>
+                            </div>
+                        `;
+                        this.checkoutBtn.disabled = true;
+                    } else {
+                        this.itemsContainer.innerHTML = state.cart.map(item => `
+                            <div class="cart-item" role="listitem">
+                                <div class="cart-item-image">
+                                    <img src="${item.image}" alt="${item.name}" loading="lazy">
+                                </div>
+                                <div class="cart-item-info">
+                                    <div class="cart-item-name">${item.name}</div>
+                                    <div class="cart-item-price">${utils.formatPrice(item.price)}</div>
+                                    <div class="cart-item-quantity">
+                                        <button class="qty-btn" onclick="TecnoMovilApp.cart.updateQuantity(${item.id}, -1)" aria-label="Disminuir cantidad">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span>${item.quantity}</span>
+                                        <button class="qty-btn" onclick="TecnoMovilApp.cart.updateQuantity(${item.id}, 1)" aria-label="Aumentar cantidad">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button class="remove-item" onclick="TecnoMovilApp.cart.remove(${item.id})" aria-label="Eliminar producto">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        `).join('');
+                        this.checkoutBtn.disabled = false;
+                    }
+                    
+                    this.subtotalElement.textContent = utils.formatPrice(this.getSubtotal());
+                    this.shippingElement.textContent = this.getShipping() === 0 ? 'GRATIS' : utils.formatPrice(this.getShipping());
+                    this.totalElement.textContent = utils.formatPrice(this.getTotalWithShipping());
+                },
+                
+                checkout() {
+                    if (state.cart.length === 0) {
+                        notifications.show('Tu carrito está vacío', 'error');
+                        return;
+                    }
+                    
+                    let message = '¡Hola! 👋 Quiero finalizar mi compra en TecnoMóvil Colombia:\n\n';
+                    message += '*PRODUCTOS:*\n';
+                    
+                    state.cart.forEach(item => {
+                        message += `• ${item.name} x${item.quantity} - ${utils.formatPrice(item.price * item.quantity)}\n`;
+                    });
+                    
+                    message += `\n*Subtotal:* ${utils.formatPrice(this.getSubtotal())}\n`;
+                    message += `*Envío:* ${this.getShipping() === 0 ? 'GRATIS' : utils.formatPrice(this.getShipping())}\n`;
+                    message += `*TOTAL:* ${utils.formatPrice(this.getTotalWithShipping())}\n\n`;
+                    message += 'Quedo atento/a a la confirmación. ¡Gracias!';
+                    
+                    const whatsappUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+                    
+                    notifications.show('Redirigiendo a WhatsApp...', 'info');
+                }
+            };
+            
+            // ============================================
+            // PRODUCT RENDERING
+            // ============================================
+            const productRenderer = {
+                grid: null,
+                
+                init() {
+                    this.grid = document.getElementById('productsGrid');
+                    this.render();
+                },
+                
+                render(filter = 'all') {
+                    let filteredProducts = products;
+                    
+                    if (filter !== 'all') {
+                        if (filter === 'promocion') {
+                            filteredProducts = products.filter(p => p.badge === 'promocion' || p.badge === 'hot');
+                        } else if (filter === 'nuevo') {
+                            filteredProducts = products.filter(p => p.badge === 'nuevo');
+                        } else {
+                            filteredProducts = products.filter(p => p.category === filter);
+                        }
+                    }
+                    
+                    if (filteredProducts.length === 0) {
+                        this.grid.innerHTML = `
+                            <div class="text-center" style="grid-column: 1/-1; padding: var(--space-12);">
+                                <i class="fas fa-search" style="font-size: 4rem; color: var(--secondary-300); margin-bottom: var(--space-4);"></i>
+                                <h3>No se encontraron productos</h3>
+                                <p>Intenta con otro filtro o categoría</p>
+                            </div>
+                        `;
+                        return;
+                    }
+                    
+                    this.grid.innerHTML = filteredProducts.map((product, index) => `
+                        <div class="product-card" data-category="${product.category}" data-badge="${product.badge}" role="listitem" style="transition-delay: ${index * 50}ms">
+                            ${product.badge ? `<span class="product-badge ${product.badge}">${product.badge === 'promocion' ? 'OFERTA' : product.badge === 'nuevo' ? 'NUEVO' : 'POPULAR'}</span>` : ''}
+                            <div class="product-image">
+                                <img src="${product.image}" alt="${product.name}" loading="lazy">
+                                <div class="product-quick-actions">
+                                    <button class="quick-action-btn" onclick="TecnoMovilApp.addToWishlist(${product.id})" aria-label="Agregar a favoritos">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="quick-action-btn" onclick="TecnoMovilApp.quickView(${product.id})" aria-label="Vista rápida">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-brand">${product.brand}</span>
+                                <h3 class="product-name">${product.name}</h3>
+                                <div class="product-specs">
+                                    <span class="product-spec"><i class="fas fa-hdd"></i> ${product.specs.storage}</span>
+                                    <span class="product-spec"><i class="fas fa-memory"></i> ${product.specs.ram}</span>
+                                    <span class="product-spec"><i class="fas fa-camera"></i> ${product.specs.camera}</span>
+                                    <span class="product-spec"><i class="fas fa-battery-full"></i> ${product.specs.battery}</span>
+                                </div>
+                                <div class="product-price">
+                                    ${product.oldPrice ? `<span class="price-old">${utils.formatPrice(product.oldPrice)}</span>` : ''}
+                                    <span class="price-new">${utils.formatPrice(product.price)}</span>
+                                    ${product.discount ? `<span class="price-discount">-${product.discount}%</span>` : ''}
+                                </div>
+                                <div class="product-actions">
+                                    <button class="btn-add-cart" onclick="TecnoMovilApp.cart.add(${product.id})">
+                                        <i class="fas fa-cart-plus"></i> Agregar
+                                    </button>
+                                    <button class="btn-view" onclick="TecnoMovilApp.quickView(${product.id})">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                    
+                    // Trigger animations
+                    setTimeout(() => {
+                        const cards = this.grid.querySelectorAll('.product-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('loaded');
+                            }, index * 100);
+                        });
+                    }, 100);
+                }
+            };
+            
+            // ============================================
+            // FILTER SYSTEM
+            // ============================================
+            const filters = {
+                container: null,
+                buttons: null,
+                
+                init() {
+                    this.container = document.getElementById('filterContainer');
+                    this.buttons = this.container.querySelectorAll('.filter-btn');
+                    this.setupEventListeners();
+                },
+                
+                setupEventListeners() {
+                    this.buttons.forEach(btn => {
+                        btn.addEventListener('click', (e) => {
+                            const filter = e.currentTarget.dataset.filter;
+                            
+                            // Update active state
+                            this.buttons.forEach(b => b.classList.remove('active'));
+                            e.currentTarget.classList.add('active');
+                            
+                            // Render products
+                            productRenderer.render(filter);
+                            state.currentFilter = filter;
+                            
+                            // Scroll to products
+                            document.getElementById('productos').scrollIntoView({ 
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        });
+                    });
+                }
+            };
+            
+            // ============================================
+            // COUNTDOWN TIMER
+            // ============================================
+            const countdown = {
+                endDate: null,
+                elements: {},
+                
+                init() {
+                    this.elements = {
+                        days: document.getElementById('days'),
+                        hours: document.getElementById('hours'),
+                        minutes: document.getElementById('minutes'),
+                        seconds: document.getElementById('seconds')
+                    };
+                    
+                    // Set end date (3 days from now)
+                    this.endDate = new Date();
+                    this.endDate.setDate(this.endDate.getDate() + CONFIG.countdownDays);
+                    
+                    this.update();
+                    setInterval(() => this.update(), 1000);
+                },
+                
+                update() {
+                    const now = new Date().getTime();
+                    const distance = this.endDate - now;
+                    
+                    if (distance < 0) {
+                        // Reset countdown
+                        this.endDate = new Date();
+                        this.endDate.setDate(this.endDate.getDate() + CONFIG.countdownDays);
+                        return;
+                    }
+                    
+                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                    
+                    this.elements.days.textContent = String(days).padStart(2, '0');
+                    this.elements.hours.textContent = String(hours).padStart(2, '0');
+                    this.elements.minutes.textContent = String(minutes).padStart(2, '0');
+                    this.elements.seconds.textContent = String(seconds).padStart(2, '0');
+                }
+            };
+            
+            // ============================================
+            // SCROLL ANIMATIONS
+            // ============================================
+            const scrollAnimations = {
+                observer: null,
+                
+                init() {
+                    const options = {
+                        root: null,
+                        rootMargin: '0px',
+                        threshold: 0.1
+                    };
+                    
+                    this.observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('animated');
+                                this.observer.unobserve(entry.target);
+                            }
+                        });
+                    }, options);
+                    
+                    const elements = document.querySelectorAll('.animate-on-scroll');
+                    elements.forEach(el => this.observer.observe(el));
+                }
+            };
+            
+            // ============================================
+            // FAQ ACCORDION
+            // ============================================
+            const faq = {
+                items: null,
+                
+                init() {
+                    this.items = document.querySelectorAll('.faq-item');
+                    this.setupEventListeners();
+                },
+                
+                setupEventListeners() {
+                    this.items.forEach(item => {
+                        const question = item.querySelector('.faq-question');
+                        
+                        question.addEventListener('click', () => this.toggle(item));
+                        question.addEventListener('keydown', (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                this.toggle(item);
+                            }
+                        });
+                    });
+                },
+                
+                toggle(item) {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all
+                    this.items.forEach(i => {
+                        i.classList.remove('active');
+                        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    });
+                    
+                    // Open clicked if wasn't active
+                    if (!isActive) {
+                        item.classList.add('active');
+                        item.querySelector('.faq-question').setAttribute('aria-expanded', 'true');
+                    }
+                }
+            };
+            
+            // ============================================
+            // MOBILE MENU
+            // ============================================
+            const mobileMenu = {
+                toggle: null,
+                menu: null,
+                icon: null,
+                
+                init() {
+                    this.toggle = document.getElementById('mobileToggle');
+                    this.menu = document.getElementById('navMenu');
+                    this.icon = this.toggle.querySelector('i');
+                    
+                    this.setupEventListeners();
+                },
+                
+                setupEventListeners() {
+                    this.toggle.addEventListener('click', () => this.toggleMenu());
+                    
+                    // Close menu on link click
+                    this.menu.querySelectorAll('a').forEach(link => {
+                        link.addEventListener('click', () => this.close());
+                    });
+                    
+                    // Close on outside click
+                    document.addEventListener('click', (e) => {
+                        if (state.isMobileMenuOpen && 
+                            !this.menu.contains(e.target) && 
+                            !this.toggle.contains(e.target)) {
+                            this.close();
+                        }
+                    });
+                },
+                
+                toggleMenu() {
+                    state.isMobileMenuOpen = !state.isMobileMenuOpen;
+                    this.menu.classList.toggle('active', state.isMobileMenuOpen);
+                    this.icon.classList.toggle('fa-bars', !state.isMobileMenuOpen);
+                    this.icon.classList.toggle('fa-times', state.isMobileMenuOpen);
+                    this.toggle.setAttribute('aria-expanded', state.isMobileMenuOpen);
+                },
+                
+                open() {
+                    state.isMobileMenuOpen = true;
+                    this.menu.classList.add('active');
+                    this.icon.classList.remove('fa-bars');
+                    this.icon.classList.add('fa-times');
+                    this.toggle.setAttribute('aria-expanded', 'true');
+                },
+                
+                close() {
+                    state.isMobileMenuOpen = false;
+                    this.menu.classList.remove('active');
+                    this.icon.classList.remove('fa-times');
+                    this.icon.classList.add('fa-bars');
+                    this.toggle.setAttribute('aria-expanded', 'false');
+                }
+            };
+            
+            // ============================================
+            // HEADER SCROLL EFFECT
+            // ============================================
+            const headerScroll = {
+                header: null,
+                
+                init() {
+                    this.header = document.getElementById('header');
+                    window.addEventListener('scroll', utils.throttle(() => this.update(), 100));
+                },
+                
+                update() {
+                    const scrolled = window.scrollY > 50;
+                    this.header.classList.toggle('scrolled', scrolled);
+                }
+            };
+            
+            // ============================================
+            // BACK TO TOP BUTTON
+            // ============================================
+            const backToTop = {
+                button: null,
+                
+                init() {
+                    this.button = document.getElementById('backToTop');
+                    window.addEventListener('scroll', utils.throttle(() => this.update(), 100));
+                    this.button.addEventListener('click', () => this.scrollToTop());
+                },
+                
+                update() {
+                    const scrolled = window.scrollY > 500;
+                    this.button.classList.toggle('visible', scrolled);
+                },
+                
+                scrollToTop() {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                }
+            };
+            
+            // ============================================
+            // CONTACT FORM
+            // ============================================
+            const contactForm = {
+                form: null,
+                
+                init() {
+                    this.form = document.getElementById('contactForm');
+                    this.setupEventListeners();
+                },
+                
+                setupEventListeners() {
+                    this.form.addEventListener('submit', (e) => this.handleSubmit(e));
+                    
+                    // Real-time validation
+                    const inputs = this.form.querySelectorAll('input, textarea');
+                    inputs.forEach(input => {
+                        input.addEventListener('blur', () => this.validateField(input));
+                        input.addEventListener('input', () => {
+                            if (input.classList.contains('error')) {
+                                this.validateField(input);
+                            }
+                        });
+                    });
+                },
+                
+                validateField(field) {
+                    const errorElement = field.parentElement.querySelector('.error-message');
+                    let isValid = true;
+                    
+                    if (field.required && !field.value.trim()) {
+                        isValid = false;
+                    }
+                    
+                    if (field.type === 'email' && field.value && !utils.isValidEmail(field.value)) {
+                        isValid = false;
+                    }
+                    
+                    if (field.type === 'tel' && field.value && !utils.isValidPhone(field.value)) {
+                        isValid = false;
+                    }
+                    
+                    field.classList.toggle('error', !isValid);
+                    if (errorElement) {
+                        errorElement.classList.toggle('show', !isValid);
+                    }
+                    
+                    return isValid;
+                },
+                
+                validateForm() {
+                    const fields = this.form.querySelectorAll('input[required], textarea[required]');
+                    let isValid = true;
+                    
+                    fields.forEach(field => {
+                        if (!this.validateField(field)) {
+                            isValid = false;
+                        }
+                    });
+                    
+                    return isValid;
+                },
+                
+                async handleSubmit(e) {
+                    e.preventDefault();
+                    
+                    if (!this.validateForm()) {
+                        notifications.show('Por favor corrige los errores en el formulario', 'error');
+                        return;
+                    }
+                    
+                    const submitBtn = this.form.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    // Show loading state
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+                    
+                    // Simulate API call
+                    await utils.sleep(2000);
+                    
+                    // Success
+                    notifications.show('¡Mensaje enviado! Te contactaremos pronto', 'success');
+                    this.form.reset();
+                    
+                    // Reset button
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalText;
+                }
+            };
+            
+            // ============================================
+            // HERO PARTICLES
+            // ============================================
+            const heroParticles = {
+                container: null,
+                
+                init() {
+                    this.container = document.getElementById('heroParticles');
+                    this.createParticles();
+                },
+                
+                createParticles() {
+                    const particleCount = 20;
+                    
+                    for (let i = 0; i < particleCount; i++) {
+                        const particle = document.createElement('div');
+                        particle.className = 'hero-particle';
+                        
+                        const size = Math.random() * 10 + 5;
+                        particle.style.width = `${size}px`;
+                        particle.style.height = `${size}px`;
+                        particle.style.left = `${Math.random() * 100}%`;
+                        particle.style.animationDelay = `${Math.random() * 20}s`;
+                        particle.style.animationDuration = `${Math.random() * 20 + 15}s`;
+                        
+                        this.container.appendChild(particle);
+                    }
+                }
+            };
+            
+            // ============================================
+            // COUNTER ANIMATION
+            // ============================================
+            const counterAnimation = {
+                counters: null,
+                
+                init() {
+                    this.counters = document.querySelectorAll('.hero-stat-number');
+                    this.setupObserver();
+                },
+                
+                setupObserver() {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                this.animate(entry.target);
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.5 });
+                    
+                    this.counters.forEach(counter => observer.observe(counter));
+                },
+                
+                animate(counter) {
+                    const target = parseInt(counter.dataset.count);
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+                    
+                    const updateCounter = () => {
+                        current += step;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current).toLocaleString('es-CO');
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target.toLocaleString('es-CO') + '+';
+                        }
+                    };
+                    
+                    updateCounter();
+                }
+            };
+            
+            // ============================================
+            // QUICK VIEW MODAL
+            // ============================================
+            const quickView = {
+                modal: null,
+                
+                init() {
+                    // Create modal dynamically
+                    this.createModal();
+                },
+                
+                createModal() {
+                    this.modal = document.createElement('div');
+                    this.modal.className = 'cart-overlay';
+                    this.modal.id = 'quickViewModal';
+                    this.modal.innerHTML = `
+                        <div class="cart-modal" style="width: 600px; max-width: 90%; right: 50%; transform: translateX(50%);">
+                            <div class="cart-header">
+                                <h3><i class="fas fa-eye"></i> Vista Rápida</h3>
+                                <button class="close-cart" id="closeQuickView">&times;</button>
+                            </div>
+                            <div class="cart-items" id="quickViewContent"></div>
+                        </div>
+                    `;
+                    document.body.appendChild(this.modal);
+                    
+                    document.getElementById('closeQuickView').addEventListener('click', () => this.close());
+                    this.modal.addEventListener('click', (e) => {
+                        if (e.target === this.modal) this.close();
+                    });
+                },
+                
+                open(productId) {
+                    const product = products.find(p => p.id === productId);
+                    if (!product) return;
+                    
+                    const content = document.getElementById('quickViewContent');
+                    content.innerHTML = `
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6);">
+                            <div>
+                                <img src="${product.image}" alt="${product.name}" style="width: 100%; border-radius: var(--radius-xl);">
+                            </div>
+                            <div>
+                                <span class="product-brand">${product.brand}</span>
+                                <h3 style="margin-bottom: var(--space-4);">${product.name}</h3>
+                                <div class="product-specs" style="margin-bottom: var(--space-4);">
+                                    <span class="product-spec"><i class="fas fa-hdd"></i> ${product.specs.storage}</span>
+                                    <span class="product-spec"><i class="fas fa-memory"></i> ${product.specs.ram}</span>
+                                    <span class="product-spec"><i class="fas fa-camera"></i> ${product.specs.camera}</span>
+                                    <span class="product-spec"><i class="fas fa-battery-full"></i> ${product.specs.battery}</span>
+                                    <span class="product-spec"><i class="fas fa-tv"></i> ${product.specs.screen}</span>
+                                </div>
+                                <div class="product-price" style="margin-bottom: var(--space-4);">
+                                    ${product.oldPrice ? `<span class="price-old">${utils.formatPrice(product.oldPrice)}</span>` : ''}
+                                    <span class="price-new">${utils.formatPrice(product.price)}</span>
+                                    ${product.discount ? `<span class="price-discount">-${product.discount}%</span>` : ''}
+                                </div>
+                                <div style="display: flex; gap: var(--space-3); margin-bottom: var(--space-4);">
+                                    <span style="color: var(--secondary-500);"><i class="fas fa-box"></i> ${product.stock} disponibles</span>
+                                    <span style="color: var(--accent-500);"><i class="fas fa-star"></i> ${product.rating} (${product.reviews} reseñas)</span>
+                                </div>
+                                <button class="btn btn-primary btn-block" onclick="TecnoMovilApp.cart.add(${product.id}); TecnoMovilApp.quickView.close()">
+                                    <i class="fas fa-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                    
+                    this.modal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                },
+                
+                close() {
+                    this.modal.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            };
+            
+            // ============================================
+            // WISHLIST
+            // ============================================
+            const wishlist = {
+                init() {
+                    const saved = utils.getLocalStorage(CONFIG.storageKeys.wishlist);
+                    if (saved) {
+                        state.wishlist = saved;
+                    }
+                },
+                
+                toggle(productId) {
+                    const index = state.wishlist.indexOf(productId);
+                    
+                    if (index > -1) {
+                        state.wishlist.splice(index, 1);
+                        notifications.show('Eliminado de favoritos');
+                    } else {
+                        state.wishlist.push(productId);
+                        notifications.show('Agregado a favoritos');
+                    }
+                    
+                    utils.setLocalStorage(CONFIG.storageKeys.wishlist, state.wishlist);
+                }
+            };
+            
+            // ============================================
+            // PERFORMANCE OPTIMIZATION
+            // ============================================
+            const performance = {
+                init() {
+                    // Lazy load images
+                    this.lazyLoadImages();
+                    
+                    // Preload critical resources
+                    this.preloadResources();
+                    
+                    // Monitor performance
+                    this.monitorPerformance();
+                },
+                
+                lazyLoadImages() {
+                    const images = document.querySelectorAll('img[loading="lazy"]');
+                    
+                    const imageObserver = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                const img = entry.target;
+                                img.src = img.dataset.src || img.src;
+                                img.classList.add('loaded');
+                                imageObserver.unobserve(img);
+                            }
+                        });
+                    });
+                    
+                    images.forEach(img => imageObserver.observe(img));
+                },
+                
+                preloadResources() {
+                    // Preload critical images
+                    const criticalImages = [
+                        'https://images.unsplash.com/photo-1598327105666-5b89351aff23?w=600&h=600&fit=crop'
+                    ];
+                    
+                    criticalImages.forEach(src => {
+                        const link = document.createElement('link');
+                        link.rel = 'preload';
+                        link.as = 'image';
+                        link.href = src;
+                        document.head.appendChild(link);
+                    });
+                },
+                
+                monitorPerformance() {
+                    if ('PerformanceObserver' in window) {
+                        const observer = new PerformanceObserver((list) => {
+                            list.getEntries().forEach((entry) => {
+                                console.log('Performance:', entry.name, entry.duration);
+                            });
+                        });
+                        
+                        observer.observe({ entryTypes: ['paint', 'largest-contentful-paint'] });
+                    }
+                }
+            };
+            
+            // ============================================
+            // PUBLIC API
+            // ============================================
+            return {
+                init() {
+                    console.log('🚀 TecnoMóvil App Initializing...');
+                    
+                    // Initialize all modules
+                    notifications.init();
+                    cart.init();
+                    productRenderer.init();
+                    filters.init();
+                    countdown.init();
+                    scrollAnimations.init();
+                    faq.init();
+                    mobileMenu.init();
+                    headerScroll.init();
+                    backToTop.init();
+                    contactForm.init();
+                    heroParticles.init();
+                    counterAnimation.init();
+                    quickView.init();
+                    wishlist.init();
+                    performance.init();
+                    
+                    console.log('✅ TecnoMóvil App Ready!');
+                },
+                
+                // Expose methods for inline event handlers
+                cart,
+                quickView: {
+                    open: (id) => quickView.open(id),
+                    close: () => quickView.close()
+                },
+                addToWishlist: (id) => wishlist.toggle(id),
+                filters
+            };
+        })();
+        
+        // ============================================
+        // INITIALIZE APP
+        // ============================================
+        document.addEventListener('DOMContentLoaded', () => {
+            TecnoMovilApp.init();
+        });
+        
+        // ============================================
+        // SERVICE WORKER REGISTRATION (PWA)
+        // ============================================
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                // Uncomment to enable PWA
+                // navigator.serviceWorker.register('/sw.js')
+                //     .then(reg => console.log('Service Worker registered'))
+                //     .catch(err => console.log('Service Worker registration failed'));
+            });
+        }
+    </script>
+</body>
+</html>
